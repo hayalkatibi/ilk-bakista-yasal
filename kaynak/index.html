@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Modified source · First Glance</title><link rel="stylesheet" href="../stil.css"></head><body><main>
+<h1>Modified open-source files</h1>
+<p>First Glance uses <a href="https://github.com/Cap-go/capacitor-bluetooth-low-energy">@capgo/capacitor-bluetooth-low-energy</a> version 9.0.2, licensed under the <a href="https://www.mozilla.org/MPL/2.0/">Mozilla Public License 2.0</a>. We changed two of its files. The full modified files, still under MPL-2.0, are here:</p>
+<ul>
+<li><a href="BluetoothLowEnergy.swift">ios/Sources/BluetoothLowEnergyPlugin/BluetoothLowEnergy.swift</a> – iOS adds the 0x2902 descriptor itself; the explicit descriptor is removed (marked “ikimiz”).</li>
+<li><a href="BluetoothLowEnergyPlugin.java">android/src/main/java/ee/forgr/plugin/bluetooth_low_energy/BluetoothLowEnergyPlugin.java</a> – the GATT connection is closed when the other side disconnects, so it does not leak (marked “ikimiz”).</li>
+</ul>
+<p>Türkçe: Bluetooth eklentisinin iki dosyasında küçük düzeltmeler yaptık; değiştirilmiş dosyaların tamamı yukarıda, MPL-2.0 lisansıyla.</p>
+</main></body></html>
