@@ -1,4 +1,4 @@
-# İlk Bakışta / First Glance – yasal sayfalar
+# Guessmate – yasal sayfalar
 
 Gizlilik politikası, kullanım koşulları ve değiştirilmiş açık kaynak dosyaları (MPL-2.0).
 
