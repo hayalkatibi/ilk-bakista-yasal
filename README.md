@@ -1,4 +1,4 @@
-# Guessmate – yasal sayfalar
+# Mashmate – yasal sayfalar
 
 Gizlilik politikası, kullanım koşulları ve değiştirilmiş açık kaynak dosyaları (MPL-2.0).
 
